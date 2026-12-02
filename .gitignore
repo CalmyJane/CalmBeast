@@ -1,0 +1,7 @@
+.venv/
+build/
+vendor/
+out/
+__pycache__/
+*.dfu
+*.zip

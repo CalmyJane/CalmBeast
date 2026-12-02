@@ -1,0 +1,7 @@
+capstone
+keystone-engine
+unicorn
+dnfile
+dncil
+pypdf
+hidapi
