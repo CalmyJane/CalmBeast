@@ -1,4 +1,4 @@
-<p align="center"><img src="docs/calm-beast.svg" alt="Calm Beast: a furry beast asleep on a synthesizer" width="760"></p>
+<p align="center"><img src="docs/calm-beast.webp" alt="Calm Beast: a calm, smiling beast with closed eyes in front of a forest and the globe" width="760"></p>
 
 # Calm Beast
 
@@ -106,3 +106,10 @@ Ideas welcome: D# and A# on the third layer are still free.
 
 MIT for the code in this repository (see [LICENSE](LICENSE)). East Beast and its firmware
 belong to Cre8audio.
+
+### Why is there no ready-made firmware download?
+A Calm Beast `.dfu` is about 97% Cre8audio's own firmware code plus 1 KB of patch. Sharing
+it would mean redistributing their firmware, which this project has no permission to do.
+So the repository ships only the patch tools, and you build the file in one command from
+the official download. `build.py` checks that file's sha256, so you always start from
+Cre8audio's genuine 1.5 firmware.
