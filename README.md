@@ -47,6 +47,13 @@ and the sequence carries on where it would have been.
 
 Spice, dice and undo reset at power-off. There is no LED feedback for the new functions.
 
+**Key labels.** Small stick-on labels for the new functions (4 mm high, to go under the
+existing labels), including a GREEN + BLUE label for the layer itself:
+[docs/labels.svg](docs/labels.svg) prints on any printer at 100 % size,
+[docs/labels.txt](docs/labels.txt) lists the texts for a label maker, and
+`tools\print-labels-dymo.ps1 -Print` prints three sets on one 54 x 101 mm label
+(99014) with a DYMO LabelWriter 450 on Windows.
+
 ## Install
 
 You need the East Beast, a micro-USB data cable, a Windows, macOS or Linux computer

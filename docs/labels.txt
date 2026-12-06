@@ -1,0 +1,16 @@
+Calm Beast key labels (third layer: hold Green, then Blue, then the key)
+One label per line: key, then the text to print.
+Dymo D1 / LetraTag: 6 mm tape, smallest font, no border. LabelWriter: labels 4 mm high, text about 2.2 mm, leave 6 mm at the left end.
+
+G+B GREEN + BLUE
+C   UNDO
+C#  REDO
+D   LENGTH
+E   GROOVE
+F   DICE ▶
+F#  ◀ DICE
+G   SPICE −
+G#  SPICE ON/OFF
+A   SPICE +
+B   BAKE
+C2  REPEAT
