@@ -19,16 +19,16 @@ Everything lives in **sequencer mode** (Green + E) on a third key layer:
 
 | Key | Function |
 |---|---|
-| **C** / **C#** | Undo / redo, five steps each |
-| **D** | Length: snap to the nearest of 8, 16 or 32 steps; again: 8 → 16 → 32 → 8 |
+| **C** / **D** | Undo / redo, five steps each |
+| **C#** | Length: snap to the nearest of 8, 16 or 32 steps; again: 8 → 16 → 32 → 8 |
 | **E** | New one-note groove on the last note you entered |
-| **F** / **F#** | Dice: next / previous groove |
-| **G** / **A** | Spice: less / more |
-| **G#** | Spice on/off: compare the groove with your original |
-| **B** | Bake the groove into the pattern |
+| **F** / **G** | Dice: previous / next groove |
+| **A** / **B** | Spice: less / more |
+| **A#** | Spice on/off: compare the groove with your original |
+| **G#** | Bake the groove into the pattern |
 | **C2** (hold) | Note repeat: every 16th plays the current note |
 
-**Length and tap recording.** Miscounted and entered nine notes? Green + Blue + D cuts to
+**Length and tap recording.** Miscounted and entered nine notes? Green + Blue + C# cuts to
 eight. Shorter patterns are padded with rests. Once the length is set, notes you play
 land on the nearest step while it runs, so you can tap a groove into an empty bar:
 clear (Green + C2), set the length, play. Green + B erases the step under the playhead.
@@ -52,7 +52,8 @@ existing labels), including a GREEN + BLUE label for the layer itself:
 [docs/labels.svg](docs/labels.svg) prints on any printer at 100 % size,
 [docs/labels.txt](docs/labels.txt) lists the texts for a label maker, and
 `tools\print-labels-dymo.ps1 -Print` prints three sets on one 54 x 101 mm label
-(99014) with a DYMO LabelWriter 450 on Windows.
+(99014) with a DYMO LabelWriter 450 on Windows; add `-Calm` for a "Calm" to stick
+above the panel's "East Beast".
 
 ## Install
 
@@ -107,7 +108,7 @@ On Linux, `flash.py` needs permission to open the USB HID device (a udev rule or
 How the firmware file, the update protocol and the patch work: [docs/TECHNICAL.md](docs/TECHNICAL.md).
 The extension code is hand-written Thumb-2 assembly in [tools/ext.py](tools/ext.py).
 
-Ideas welcome: D# and A# on the third layer are still free.
+Ideas welcome: D# and F# on the third layer are still free.
 
 ## License
 

@@ -4,13 +4,13 @@ Dymo D1 / LetraTag: 6 mm tape, smallest font, no border. LabelWriter: labels 4 m
 
 G+B GREEN + BLUE
 C   UNDO
-C#  REDO
-D   LENGTH
+C#  LENGTH
+D   REDO
 E   GROOVE
-F   DICE ▶
-F#  ◀ DICE
-G   SPICE −
-G#  SPICE ON/OFF
-A   SPICE +
-B   BAKE
+F   ◀ DICE
+G   DICE ▶
+G#  BAKE
+A   SPICE −
+A#  SPICE ON/OFF
+B   SPICE +
 C2  REPEAT

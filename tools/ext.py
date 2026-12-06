@@ -481,8 +481,10 @@ EXTCODE = {
     """,
 }
 # Green+Blue + key, C to C2.
-KEYS = ["undo", "redo", "length", "nothing", "randomize", "dice", "diceback",
-        "spdown", "sptoggle", "spup", "nothing", "bake", "nothing"]
+# C undo, C# length, D redo, E groove, F dice back, G dice, G# bake, A spice-,
+# A# spice on/off, B spice+ (C2 is note repeat, handled in the step player).
+KEYS = ["undo", "length", "redo", "nothing", "randomize", "diceback", "nothing",
+        "dice", "bake", "spdown", "sptoggle", "spup", "nothing"]
 KEYTAB = bytes([9, 2, 10, 3, 11, 12, 4, 13, 5, 14, 6, 15, 16])
 TONES = bytes([12, 12, 12, 7, 12, 19, 24, 7])
 # Chance out of 128 that each of 16 steps plays: syncopated, about five notes per bar.

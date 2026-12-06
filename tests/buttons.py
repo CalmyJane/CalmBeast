@@ -114,22 +114,22 @@ def tap(*names):
     return out + [{7}, set()]
 
 
-assert play(*tap("D"))[-1] == N + [254] * 4
-assert play(*tap("D"), *tap("C"))[-1] == N
-assert play(*tap("D"), *tap("C"), *tap("C#"))[-1] == N + [254] * 4
-assert play(*tap("D", "D", "D"))[-1] == N + [254] * 28
-assert play(*tap("D", "D", "D", "C", "C"))[-1] == N + [254] * 4
+assert play(*tap("C#"))[-1] == N + [254] * 4
+assert play(*tap("C#"), *tap("C"))[-1] == N
+assert play(*tap("C#"), *tap("C"), *tap("D"))[-1] == N + [254] * 4
+assert play(*tap("C#", "C#", "C#"))[-1] == N + [254] * 28
+assert play(*tap("C#", "C#", "C#", "C", "C"))[-1] == N + [254] * 4
 assert play({9}, set(), {9}, set(), *tap("C"))[-1] == N + [36]
 for name, press in (("clear", [{7}, {7, 16}, {7}, set()]), ("random", [{0}, {0, 12}, {0}, set()]),
                     ("note", [{9}, set()]), ("rest", [{7}, {7, 15}, {7}, set()]), ("E", tap("E"))):
-    shots = play(*press, *tap("C"), *tap("C#"))
+    shots = play(*press, *tap("C"), *tap("D"))
     changed = shots[len(press) - 1]
     assert changed != N and shots[len(press) + len(tap("C")) - 1] == N and shots[-1] == changed, name
 q = play(*tap("E"))[-1]
 assert len(q) == 4 and all(x in N + [254] for x in q)
-for k in ("D#", "A#", "C2"):  # unassigned
+for k in ("D#", "F#", "C2"):  # unassigned
     assert all(p == N for p in play(*tap(k)))
-for k in ("F", "F#", "G", "G#", "A"):  # variation never touches the pattern
+for k in ("F", "G", "A", "A#", "B"):  # variation never touches the pattern
     assert all(p == N for p in play(*tap(k, k, k)))
 # Letting go in any order must not play or add a note.
 for k in KEYS:
@@ -137,8 +137,8 @@ for k in KEYS:
         a = play({7}, {7, 0}, {7, 0, KEYS[k]}, *order)
         assert all(p == a[2] for p in a[2:]), (k, order)
 # Holding a key does not repeat it; a key held before the modifiers does nothing.
-assert play({7}, {7, 0}, *[{7, 0, KEYS["D"]}] * 5)[-1] == N + [254] * 4
-assert play({KEYS["D"]}, {KEYS["D"], 7}, {KEYS["D"], 7, 0}, set())[-1] == N + [38]
+assert play({7}, {7, 0}, *[{7, 0, KEYS["C#"]}] * 5)[-1] == N + [254] * 4
+assert play({KEYS["C#"]}, {KEYS["C#"], 7}, {KEYS["C#"], 7, 0}, set())[-1] == N + [37]
 # Off and arp modes, or no extra block: stock.
 for mode in (0, 2):
     for k in KEYS:

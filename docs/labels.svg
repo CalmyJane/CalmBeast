@@ -11,142 +11,142 @@
 <rect class="cut" x="41.0" y="38" width="10.0" height="4.0"/>
 <text x="46.00" y="41.12" text-anchor="middle">UNDO</text>
 <text class="note" x="46.00" y="44.40" text-anchor="middle" style="font-size:2.2px">C</text>
-<rect class="cut" x="54.0" y="38" width="10.0" height="4.0"/>
-<text x="59.00" y="41.12" text-anchor="middle">REDO</text>
-<text class="note" x="59.00" y="44.40" text-anchor="middle" style="font-size:2.2px">C#</text>
-<rect class="cut" x="67.0" y="38" width="14.0" height="4.0"/>
-<text x="74.00" y="41.12" text-anchor="middle">LENGTH</text>
-<text class="note" x="74.00" y="44.40" text-anchor="middle" style="font-size:2.2px">D</text>
+<rect class="cut" x="54.0" y="38" width="14.0" height="4.0"/>
+<text x="61.00" y="41.12" text-anchor="middle">LENGTH</text>
+<text class="note" x="61.00" y="44.40" text-anchor="middle" style="font-size:2.2px">C#</text>
+<rect class="cut" x="71.0" y="38" width="10.0" height="4.0"/>
+<text x="76.00" y="41.12" text-anchor="middle">REDO</text>
+<text class="note" x="76.00" y="44.40" text-anchor="middle" style="font-size:2.2px">D</text>
 <rect class="cut" x="84.0" y="38" width="14.0" height="4.0"/>
 <text x="91.00" y="41.12" text-anchor="middle">GROOVE</text>
 <text class="note" x="91.00" y="44.40" text-anchor="middle" style="font-size:2.2px">E</text>
 <rect class="cut" x="101.0" y="38" width="14.0" height="4.0"/>
-<text x="108.00" y="41.12" text-anchor="middle">DICE ▶</text>
+<text x="108.00" y="41.12" text-anchor="middle">◀ DICE</text>
 <text class="note" x="108.00" y="44.40" text-anchor="middle" style="font-size:2.2px">F</text>
 <rect class="cut" x="118.0" y="38" width="14.0" height="4.0"/>
-<text x="125.00" y="41.12" text-anchor="middle">◀ DICE</text>
-<text class="note" x="125.00" y="44.40" text-anchor="middle" style="font-size:2.2px">F#</text>
-<rect class="cut" x="135.0" y="38" width="16.0" height="4.0"/>
-<text x="143.00" y="41.12" text-anchor="middle">SPICE −</text>
-<text class="note" x="143.00" y="44.40" text-anchor="middle" style="font-size:2.2px">G</text>
-<rect class="cut" x="154.0" y="38" width="26.0" height="4.0"/>
-<text x="167.00" y="41.12" text-anchor="middle">SPICE ON/OFF</text>
-<text class="note" x="167.00" y="44.40" text-anchor="middle" style="font-size:2.2px">G#</text>
+<text x="125.00" y="41.12" text-anchor="middle">DICE ▶</text>
+<text class="note" x="125.00" y="44.40" text-anchor="middle" style="font-size:2.2px">G</text>
+<rect class="cut" x="135.0" y="38" width="10.0" height="4.0"/>
+<text x="140.00" y="41.12" text-anchor="middle">BAKE</text>
+<text class="note" x="140.00" y="44.40" text-anchor="middle" style="font-size:2.2px">G#</text>
+<rect class="cut" x="148.0" y="38" width="16.0" height="4.0"/>
+<text x="156.00" y="41.12" text-anchor="middle">SPICE −</text>
+<text class="note" x="156.00" y="44.40" text-anchor="middle" style="font-size:2.2px">A</text>
+<rect class="cut" x="167.0" y="38" width="26.0" height="4.0"/>
+<text x="180.00" y="41.12" text-anchor="middle">SPICE ON/OFF</text>
+<text class="note" x="180.00" y="44.40" text-anchor="middle" style="font-size:2.2px">A#</text>
 <rect class="cut" x="12" y="46.0" width="16.0" height="4.0"/>
 <text x="20.00" y="49.12" text-anchor="middle">SPICE +</text>
-<text class="note" x="20.00" y="52.40" text-anchor="middle" style="font-size:2.2px">A</text>
-<rect class="cut" x="31.0" y="46.0" width="10.0" height="4.0"/>
-<text x="36.00" y="49.12" text-anchor="middle">BAKE</text>
-<text class="note" x="36.00" y="52.40" text-anchor="middle" style="font-size:2.2px">B</text>
-<rect class="cut" x="44.0" y="46.0" width="14.0" height="4.0"/>
-<text x="51.00" y="49.12" text-anchor="middle">REPEAT</text>
-<text class="note" x="51.00" y="52.40" text-anchor="middle" style="font-size:2.2px">C2</text>
+<text class="note" x="20.00" y="52.40" text-anchor="middle" style="font-size:2.2px">B</text>
+<rect class="cut" x="31.0" y="46.0" width="14.0" height="4.0"/>
+<text x="38.00" y="49.12" text-anchor="middle">REPEAT</text>
+<text class="note" x="38.00" y="52.40" text-anchor="middle" style="font-size:2.2px">C2</text>
 <rect class="cut" x="12" y="62.0" width="26.0" height="4.0"/>
 <text x="25.00" y="65.12" text-anchor="middle">GREEN + BLUE</text>
 <text class="note" x="25.00" y="68.40" text-anchor="middle" style="font-size:2.2px">G+B</text>
 <rect class="cut" x="41.0" y="62.0" width="10.0" height="4.0"/>
 <text x="46.00" y="65.12" text-anchor="middle">UNDO</text>
 <text class="note" x="46.00" y="68.40" text-anchor="middle" style="font-size:2.2px">C</text>
-<rect class="cut" x="54.0" y="62.0" width="10.0" height="4.0"/>
-<text x="59.00" y="65.12" text-anchor="middle">REDO</text>
-<text class="note" x="59.00" y="68.40" text-anchor="middle" style="font-size:2.2px">C#</text>
-<rect class="cut" x="67.0" y="62.0" width="14.0" height="4.0"/>
-<text x="74.00" y="65.12" text-anchor="middle">LENGTH</text>
-<text class="note" x="74.00" y="68.40" text-anchor="middle" style="font-size:2.2px">D</text>
+<rect class="cut" x="54.0" y="62.0" width="14.0" height="4.0"/>
+<text x="61.00" y="65.12" text-anchor="middle">LENGTH</text>
+<text class="note" x="61.00" y="68.40" text-anchor="middle" style="font-size:2.2px">C#</text>
+<rect class="cut" x="71.0" y="62.0" width="10.0" height="4.0"/>
+<text x="76.00" y="65.12" text-anchor="middle">REDO</text>
+<text class="note" x="76.00" y="68.40" text-anchor="middle" style="font-size:2.2px">D</text>
 <rect class="cut" x="84.0" y="62.0" width="14.0" height="4.0"/>
 <text x="91.00" y="65.12" text-anchor="middle">GROOVE</text>
 <text class="note" x="91.00" y="68.40" text-anchor="middle" style="font-size:2.2px">E</text>
 <rect class="cut" x="101.0" y="62.0" width="14.0" height="4.0"/>
-<text x="108.00" y="65.12" text-anchor="middle">DICE ▶</text>
+<text x="108.00" y="65.12" text-anchor="middle">◀ DICE</text>
 <text class="note" x="108.00" y="68.40" text-anchor="middle" style="font-size:2.2px">F</text>
 <rect class="cut" x="118.0" y="62.0" width="14.0" height="4.0"/>
-<text x="125.00" y="65.12" text-anchor="middle">◀ DICE</text>
-<text class="note" x="125.00" y="68.40" text-anchor="middle" style="font-size:2.2px">F#</text>
-<rect class="cut" x="135.0" y="62.0" width="16.0" height="4.0"/>
-<text x="143.00" y="65.12" text-anchor="middle">SPICE −</text>
-<text class="note" x="143.00" y="68.40" text-anchor="middle" style="font-size:2.2px">G</text>
-<rect class="cut" x="154.0" y="62.0" width="26.0" height="4.0"/>
-<text x="167.00" y="65.12" text-anchor="middle">SPICE ON/OFF</text>
-<text class="note" x="167.00" y="68.40" text-anchor="middle" style="font-size:2.2px">G#</text>
+<text x="125.00" y="65.12" text-anchor="middle">DICE ▶</text>
+<text class="note" x="125.00" y="68.40" text-anchor="middle" style="font-size:2.2px">G</text>
+<rect class="cut" x="135.0" y="62.0" width="10.0" height="4.0"/>
+<text x="140.00" y="65.12" text-anchor="middle">BAKE</text>
+<text class="note" x="140.00" y="68.40" text-anchor="middle" style="font-size:2.2px">G#</text>
+<rect class="cut" x="148.0" y="62.0" width="16.0" height="4.0"/>
+<text x="156.00" y="65.12" text-anchor="middle">SPICE −</text>
+<text class="note" x="156.00" y="68.40" text-anchor="middle" style="font-size:2.2px">A</text>
+<rect class="cut" x="167.0" y="62.0" width="26.0" height="4.0"/>
+<text x="180.00" y="65.12" text-anchor="middle">SPICE ON/OFF</text>
+<text class="note" x="180.00" y="68.40" text-anchor="middle" style="font-size:2.2px">A#</text>
 <rect class="cut" x="12" y="70.0" width="16.0" height="4.0"/>
 <text x="20.00" y="73.12" text-anchor="middle">SPICE +</text>
-<text class="note" x="20.00" y="76.40" text-anchor="middle" style="font-size:2.2px">A</text>
-<rect class="cut" x="31.0" y="70.0" width="10.0" height="4.0"/>
-<text x="36.00" y="73.12" text-anchor="middle">BAKE</text>
-<text class="note" x="36.00" y="76.40" text-anchor="middle" style="font-size:2.2px">B</text>
-<rect class="cut" x="44.0" y="70.0" width="14.0" height="4.0"/>
-<text x="51.00" y="73.12" text-anchor="middle">REPEAT</text>
-<text class="note" x="51.00" y="76.40" text-anchor="middle" style="font-size:2.2px">C2</text>
+<text class="note" x="20.00" y="76.40" text-anchor="middle" style="font-size:2.2px">B</text>
+<rect class="cut" x="31.0" y="70.0" width="14.0" height="4.0"/>
+<text x="38.00" y="73.12" text-anchor="middle">REPEAT</text>
+<text class="note" x="38.00" y="76.40" text-anchor="middle" style="font-size:2.2px">C2</text>
 <rect class="cut" x="12" y="86.0" width="26.0" height="4.0"/>
 <text x="25.00" y="89.12" text-anchor="middle">GREEN + BLUE</text>
 <text class="note" x="25.00" y="92.40" text-anchor="middle" style="font-size:2.2px">G+B</text>
 <rect class="cut" x="41.0" y="86.0" width="10.0" height="4.0"/>
 <text x="46.00" y="89.12" text-anchor="middle">UNDO</text>
 <text class="note" x="46.00" y="92.40" text-anchor="middle" style="font-size:2.2px">C</text>
-<rect class="cut" x="54.0" y="86.0" width="10.0" height="4.0"/>
-<text x="59.00" y="89.12" text-anchor="middle">REDO</text>
-<text class="note" x="59.00" y="92.40" text-anchor="middle" style="font-size:2.2px">C#</text>
-<rect class="cut" x="67.0" y="86.0" width="14.0" height="4.0"/>
-<text x="74.00" y="89.12" text-anchor="middle">LENGTH</text>
-<text class="note" x="74.00" y="92.40" text-anchor="middle" style="font-size:2.2px">D</text>
+<rect class="cut" x="54.0" y="86.0" width="14.0" height="4.0"/>
+<text x="61.00" y="89.12" text-anchor="middle">LENGTH</text>
+<text class="note" x="61.00" y="92.40" text-anchor="middle" style="font-size:2.2px">C#</text>
+<rect class="cut" x="71.0" y="86.0" width="10.0" height="4.0"/>
+<text x="76.00" y="89.12" text-anchor="middle">REDO</text>
+<text class="note" x="76.00" y="92.40" text-anchor="middle" style="font-size:2.2px">D</text>
 <rect class="cut" x="84.0" y="86.0" width="14.0" height="4.0"/>
 <text x="91.00" y="89.12" text-anchor="middle">GROOVE</text>
 <text class="note" x="91.00" y="92.40" text-anchor="middle" style="font-size:2.2px">E</text>
 <rect class="cut" x="101.0" y="86.0" width="14.0" height="4.0"/>
-<text x="108.00" y="89.12" text-anchor="middle">DICE ▶</text>
+<text x="108.00" y="89.12" text-anchor="middle">◀ DICE</text>
 <text class="note" x="108.00" y="92.40" text-anchor="middle" style="font-size:2.2px">F</text>
 <rect class="cut" x="118.0" y="86.0" width="14.0" height="4.0"/>
-<text x="125.00" y="89.12" text-anchor="middle">◀ DICE</text>
-<text class="note" x="125.00" y="92.40" text-anchor="middle" style="font-size:2.2px">F#</text>
-<rect class="cut" x="135.0" y="86.0" width="16.0" height="4.0"/>
-<text x="143.00" y="89.12" text-anchor="middle">SPICE −</text>
-<text class="note" x="143.00" y="92.40" text-anchor="middle" style="font-size:2.2px">G</text>
-<rect class="cut" x="154.0" y="86.0" width="26.0" height="4.0"/>
-<text x="167.00" y="89.12" text-anchor="middle">SPICE ON/OFF</text>
-<text class="note" x="167.00" y="92.40" text-anchor="middle" style="font-size:2.2px">G#</text>
+<text x="125.00" y="89.12" text-anchor="middle">DICE ▶</text>
+<text class="note" x="125.00" y="92.40" text-anchor="middle" style="font-size:2.2px">G</text>
+<rect class="cut" x="135.0" y="86.0" width="10.0" height="4.0"/>
+<text x="140.00" y="89.12" text-anchor="middle">BAKE</text>
+<text class="note" x="140.00" y="92.40" text-anchor="middle" style="font-size:2.2px">G#</text>
+<rect class="cut" x="148.0" y="86.0" width="16.0" height="4.0"/>
+<text x="156.00" y="89.12" text-anchor="middle">SPICE −</text>
+<text class="note" x="156.00" y="92.40" text-anchor="middle" style="font-size:2.2px">A</text>
+<rect class="cut" x="167.0" y="86.0" width="26.0" height="4.0"/>
+<text x="180.00" y="89.12" text-anchor="middle">SPICE ON/OFF</text>
+<text class="note" x="180.00" y="92.40" text-anchor="middle" style="font-size:2.2px">A#</text>
 <rect class="cut" x="12" y="94.0" width="16.0" height="4.0"/>
 <text x="20.00" y="97.12" text-anchor="middle">SPICE +</text>
-<text class="note" x="20.00" y="100.40" text-anchor="middle" style="font-size:2.2px">A</text>
-<rect class="cut" x="31.0" y="94.0" width="10.0" height="4.0"/>
-<text x="36.00" y="97.12" text-anchor="middle">BAKE</text>
-<text class="note" x="36.00" y="100.40" text-anchor="middle" style="font-size:2.2px">B</text>
-<rect class="cut" x="44.0" y="94.0" width="14.0" height="4.0"/>
-<text x="51.00" y="97.12" text-anchor="middle">REPEAT</text>
-<text class="note" x="51.00" y="100.40" text-anchor="middle" style="font-size:2.2px">C2</text>
+<text class="note" x="20.00" y="100.40" text-anchor="middle" style="font-size:2.2px">B</text>
+<rect class="cut" x="31.0" y="94.0" width="14.0" height="4.0"/>
+<text x="38.00" y="97.12" text-anchor="middle">REPEAT</text>
+<text class="note" x="38.00" y="100.40" text-anchor="middle" style="font-size:2.2px">C2</text>
 <rect class="cut" x="12" y="110.0" width="26.0" height="4.0"/>
 <text x="25.00" y="113.12" text-anchor="middle">GREEN + BLUE</text>
 <text class="note" x="25.00" y="116.40" text-anchor="middle" style="font-size:2.2px">G+B</text>
 <rect class="cut" x="41.0" y="110.0" width="10.0" height="4.0"/>
 <text x="46.00" y="113.12" text-anchor="middle">UNDO</text>
 <text class="note" x="46.00" y="116.40" text-anchor="middle" style="font-size:2.2px">C</text>
-<rect class="cut" x="54.0" y="110.0" width="10.0" height="4.0"/>
-<text x="59.00" y="113.12" text-anchor="middle">REDO</text>
-<text class="note" x="59.00" y="116.40" text-anchor="middle" style="font-size:2.2px">C#</text>
-<rect class="cut" x="67.0" y="110.0" width="14.0" height="4.0"/>
-<text x="74.00" y="113.12" text-anchor="middle">LENGTH</text>
-<text class="note" x="74.00" y="116.40" text-anchor="middle" style="font-size:2.2px">D</text>
+<rect class="cut" x="54.0" y="110.0" width="14.0" height="4.0"/>
+<text x="61.00" y="113.12" text-anchor="middle">LENGTH</text>
+<text class="note" x="61.00" y="116.40" text-anchor="middle" style="font-size:2.2px">C#</text>
+<rect class="cut" x="71.0" y="110.0" width="10.0" height="4.0"/>
+<text x="76.00" y="113.12" text-anchor="middle">REDO</text>
+<text class="note" x="76.00" y="116.40" text-anchor="middle" style="font-size:2.2px">D</text>
 <rect class="cut" x="84.0" y="110.0" width="14.0" height="4.0"/>
 <text x="91.00" y="113.12" text-anchor="middle">GROOVE</text>
 <text class="note" x="91.00" y="116.40" text-anchor="middle" style="font-size:2.2px">E</text>
 <rect class="cut" x="101.0" y="110.0" width="14.0" height="4.0"/>
-<text x="108.00" y="113.12" text-anchor="middle">DICE ▶</text>
+<text x="108.00" y="113.12" text-anchor="middle">◀ DICE</text>
 <text class="note" x="108.00" y="116.40" text-anchor="middle" style="font-size:2.2px">F</text>
 <rect class="cut" x="118.0" y="110.0" width="14.0" height="4.0"/>
-<text x="125.00" y="113.12" text-anchor="middle">◀ DICE</text>
-<text class="note" x="125.00" y="116.40" text-anchor="middle" style="font-size:2.2px">F#</text>
-<rect class="cut" x="135.0" y="110.0" width="16.0" height="4.0"/>
-<text x="143.00" y="113.12" text-anchor="middle">SPICE −</text>
-<text class="note" x="143.00" y="116.40" text-anchor="middle" style="font-size:2.2px">G</text>
-<rect class="cut" x="154.0" y="110.0" width="26.0" height="4.0"/>
-<text x="167.00" y="113.12" text-anchor="middle">SPICE ON/OFF</text>
-<text class="note" x="167.00" y="116.40" text-anchor="middle" style="font-size:2.2px">G#</text>
+<text x="125.00" y="113.12" text-anchor="middle">DICE ▶</text>
+<text class="note" x="125.00" y="116.40" text-anchor="middle" style="font-size:2.2px">G</text>
+<rect class="cut" x="135.0" y="110.0" width="10.0" height="4.0"/>
+<text x="140.00" y="113.12" text-anchor="middle">BAKE</text>
+<text class="note" x="140.00" y="116.40" text-anchor="middle" style="font-size:2.2px">G#</text>
+<rect class="cut" x="148.0" y="110.0" width="16.0" height="4.0"/>
+<text x="156.00" y="113.12" text-anchor="middle">SPICE −</text>
+<text class="note" x="156.00" y="116.40" text-anchor="middle" style="font-size:2.2px">A</text>
+<rect class="cut" x="167.0" y="110.0" width="26.0" height="4.0"/>
+<text x="180.00" y="113.12" text-anchor="middle">SPICE ON/OFF</text>
+<text class="note" x="180.00" y="116.40" text-anchor="middle" style="font-size:2.2px">A#</text>
 <rect class="cut" x="12" y="118.0" width="16.0" height="4.0"/>
 <text x="20.00" y="121.12" text-anchor="middle">SPICE +</text>
-<text class="note" x="20.00" y="124.40" text-anchor="middle" style="font-size:2.2px">A</text>
-<rect class="cut" x="31.0" y="118.0" width="10.0" height="4.0"/>
-<text x="36.00" y="121.12" text-anchor="middle">BAKE</text>
-<text class="note" x="36.00" y="124.40" text-anchor="middle" style="font-size:2.2px">B</text>
-<rect class="cut" x="44.0" y="118.0" width="14.0" height="4.0"/>
-<text x="51.00" y="121.12" text-anchor="middle">REPEAT</text>
-<text class="note" x="51.00" y="124.40" text-anchor="middle" style="font-size:2.2px">C2</text>
+<text class="note" x="20.00" y="124.40" text-anchor="middle" style="font-size:2.2px">B</text>
+<rect class="cut" x="31.0" y="118.0" width="14.0" height="4.0"/>
+<text x="38.00" y="121.12" text-anchor="middle">REPEAT</text>
+<text class="note" x="38.00" y="124.40" text-anchor="middle" style="font-size:2.2px">C2</text>
 </svg>

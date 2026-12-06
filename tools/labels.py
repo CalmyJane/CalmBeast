@@ -1,7 +1,7 @@
 """Write docs/labels.svg (A4, 1:1 in mm) and docs/labels.txt."""
-KEYS = [("G+B", "GREEN + BLUE"), ("C", "UNDO"), ("C#", "REDO"), ("D", "LENGTH"), ("D#", None), ("E", "GROOVE"),
-        ("F", "DICE ▶"), ("F#", "◀ DICE"), ("G", "SPICE −"), ("G#", "SPICE ON/OFF"),
-        ("A", "SPICE +"), ("A#", None), ("B", "BAKE"), ("C2", "REPEAT")]
+KEYS = [("G+B", "GREEN + BLUE"), ("C", "UNDO"), ("C#", "LENGTH"), ("D", "REDO"), ("E", "GROOVE"),
+        ("F", "◀ DICE"), ("G", "DICE ▶"), ("G#", "BAKE"), ("A", "SPICE −"),
+        ("A#", "SPICE ON/OFF"), ("B", "SPICE +"), ("C2", "REPEAT")]
 H = 4.0          # label height, mm
 FS = 3.1         # font size, mm (caps about 2.9 mm high)
 CW = 2.0        # rough width per character at FS, condensed bold
